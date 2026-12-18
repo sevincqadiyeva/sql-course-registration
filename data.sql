@@ -1,0 +1,105 @@
+SET NAMES utf8mb4;
+
+INSERT INTO departments (dept_name, dept_building) VALUES
+('Kompüter elmləri', 'A korpusu'),
+('Riyaziyyat', 'C korpusu'),
+('İqtisadiyyat', 'B korpusu'),
+('Fizika', 'D korpusu');
+
+INSERT INTO instructors (instructor_name, dept_id) VALUES
+('R. Həsənov', 1),
+('N. İsmayılov', 1),
+('L. Əliyeva', 2),
+('F. Quliyev', 3),
+('E. Məmmədli', 3),
+('K. Sadıqova', 4);
+
+INSERT INTO students (student_code, student_name, student_email) VALUES
+('S101', 'Aysel Məmmədova', 'aysel.m@uni.edu'),
+('S102', 'Tural Kərimov', 'tural.k@uni.edu'),
+('S103', 'Leyla Hüseynova', 'leyla.h@uni.edu'),
+('S104', 'Murad Əliyev', 'murad.a@uni.edu'),
+('S105', 'Nigar Qasımova', 'nigar.q@uni.edu'),
+('S106', 'Elvin Babayev', 'elvin.b@uni.edu'),
+('S107', 'Zəhra Rzayeva', 'zehra.r@uni.edu'),
+('S108', 'Kamran Nəcəfov', 'kamran.n@uni.edu'),
+('S109', 'Fidan Cəfərova', 'fidan.c@uni.edu'),
+('S110', 'Orxan Verdiyeva', 'orxan.v@uni.edu'),
+('S111', 'Səbinə Tağıyeva', 'sebina.t@uni.edu'),
+('S112', 'Rəşad Mehdiyev', 'resad.m@uni.edu'),
+('S113', 'Nəzrin Abbasova', 'nezrin.a@uni.edu'),
+('S114', 'Amin Sultanov', 'amin.s@uni.edu'),
+('S115', 'Günay İbrahimova', 'gunay.i@uni.edu');
+
+INSERT INTO student_phones (student_id, phone) VALUES
+(1, '050-111-2233'), (1, '055-444-5566'),
+(2, '070-222-3344'),
+(3, '051-333-4455'), (3, '077-666-7788'),
+(4, '050-777-8899'),
+(5, '055-888-9900'),
+(6, '070-999-0011'),
+(7, '051-121-2323'),
+(8, '050-343-4545'),
+(9, '055-565-6767'),
+(10, '070-787-8989'),
+(11, '051-909-0101'),
+(12, '050-202-3030'),
+(13, '055-404-5050'),
+(14, '070-606-7070');
+
+INSERT INTO courses (course_code, course_title, credits, dept_id, instructor_id) VALUES
+('CS101', 'Proqramlaşdırmaya giriş', 4, 1, 1),
+('CS205', 'Verilənlər bazası', 4, 1, 2),
+('CS310', 'Alqoritmlər', 5, 1, 1),
+('MATH201', 'Xətti cəbr', 3, 2, 3),
+('MATH301', 'Ehtimal nəzəriyyəsi', 4, 2, 3),
+('ECON110', 'Mikroiqtisadiyyat', 3, 3, 4),
+('ECON220', 'Makroiqtisadiyyat', 4, 3, 5),
+('PHYS101', 'Ümumi fizika', 4, 4, 6),
+('CS401', 'Maşın öyrənməsi', 4, 1, 2),
+('PHYS390', 'Kvant optikası', 3, 4, 6);
+
+-- S115 heç bir kursa yazılmayıb; PHYS390 kursunda 0 tələbə var; S101 və S102 Payız 2026-da >3 kurs götürür
+INSERT INTO enrollments (student_id, course_id, semester, grade) VALUES
+(1, 1, 'Payız 2026', 91.00),
+(1, 2, 'Payız 2026', 94.00),
+(1, 3, 'Payız 2026', 89.00),
+(1, 4, 'Payız 2026', 92.00),
+(1, 5, 'Payız 2026', 95.00),
+(2, 1, 'Payız 2026', 78.00),
+(2, 2, 'Payız 2026', 88.00),
+(2, 4, 'Payız 2026', 81.00),
+(2, 6, 'Payız 2026', 84.00),
+(3, 4, 'Payız 2026', 95.00),
+(3, 6, 'Yaz 2026', 82.00),
+(3, 1, 'Payız 2026', 87.00),
+(4, 1, 'Payız 2026', 74.00),
+(4, 2, 'Payız 2026', 79.00),
+(4, 7, 'Yaz 2026', 83.00),
+(5, 6, 'Payız 2026', 88.00),
+(5, 7, 'Payız 2026', 90.00),
+(5, 4, 'Yaz 2026', 86.00),
+(6, 1, 'Payız 2026', 65.00),
+(6, 3, 'Payız 2026', 72.00),
+(6, 8, 'Yaz 2026', 76.00),
+(7, 2, 'Payız 2026', 93.00),
+(7, 5, 'Payız 2026', 91.00),
+(7, 9, 'Yaz 2026', 89.00),
+(8, 1, 'Payız 2026', 80.00),
+(8, 4, 'Payız 2026', 77.00),
+(8, 6, 'Yaz 2026', 85.00),
+(9, 5, 'Payız 2026', 84.00),
+(9, 7, 'Payız 2026', 82.00),
+(9, 8, 'Payız 2026', 79.00),
+(10, 2, 'Payız 2026', 71.00),
+(10, 3, 'Payız 2026', 69.00),
+(10, 9, 'Yaz 2026', 73.00),
+(11, 6, 'Payız 2026', 92.00),
+(11, 7, 'Payız 2026', 94.00),
+(12, 8, 'Payız 2026', 81.00),
+(12, 9, 'Payız 2026', 85.00),
+(13, 4, 'Payız 2026', 88.00),
+(13, 5, 'Payız 2026', 90.00),
+(14, 1, 'Yaz 2026', 76.00),
+(14, 2, 'Yaz 2026', 82.00),
+(14, 3, 'Payız 2026', 78.00);
