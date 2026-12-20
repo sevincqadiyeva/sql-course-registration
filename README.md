@@ -1,7 +1,7 @@
 # sql-course-registration
 
 - Qrup üzvləri:
-  - Qadiyeva Sevinc (ID: M2026200693)
+  - Qadiyeva Sevinc
   - Quliyeva Nilufər
   - Əliyeva Zenfira
 - DBMS: MySQL 8
