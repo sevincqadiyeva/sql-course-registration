@@ -1,9 +1,9 @@
 # sql-course-registration
 
 - Qrup üzvləri:
-  - Qadiyeva Sevinc (ID: BURA_YAZIN)
-  - Quliyeva Nilufər (ID: BURA_YAZIN)
-  - Əliyeva Zenfira (ID: BURA_YAZIN)
+  - Qadiyeva Sevinc
+  - Quliyeva Nilufər
+  - Əliyeva Zenfira
 - DBMS: MySQL 8
 
 ## Repozitoriya strukturu
