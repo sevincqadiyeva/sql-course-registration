@@ -70,9 +70,8 @@ ORDER BY student_avg DESC;
 -- Q10: Hər tələbənin Payız 2026 semestrində götürdüyü ümumi krediti çoxdan aza doğru göstərin.
 SELECT s.student_code, s.student_name, COALESCE(SUM(c.credits), 0) AS total_credits
 FROM students s
-JOIN enrollments e ON s.student_id = e.student_id
-JOIN courses c ON e.course_id = c.course_id
-WHERE e.semester = 'Payız 2026'
+LEFT JOIN enrollments e ON s.student_id = e.student_id AND e.semester = 'Payız 2026'
+LEFT JOIN courses c ON e.course_id = c.course_id
 GROUP BY s.student_id, s.student_code, s.student_name
 ORDER BY total_credits DESC, s.student_name ASC;
 
