@@ -24,7 +24,7 @@ INSERT INTO students (student_code, student_name, student_email) VALUES
 ('S107', 'Zəhra Rzayeva', 'zehra.r@uni.edu'),
 ('S108', 'Kamran Nəcəfov', 'kamran.n@uni.edu'),
 ('S109', 'Fidan Cəfərova', 'fidan.c@uni.edu'),
-('S110', 'Orxan Verdiyeva', 'orxan.v@uni.edu'),
+('S110', 'Orxan Verdiyev', 'orxan.v@uni.edu'),
 ('S111', 'Səbinə Tağıyeva', 'sebina.t@uni.edu'),
 ('S112', 'Rəşad Mehdiyev', 'resad.m@uni.edu'),
 ('S113', 'Nəzrin Abbasova', 'nezrin.a@uni.edu'),
